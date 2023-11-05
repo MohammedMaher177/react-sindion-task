@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "json-server": "json-server --watch db.json --port 3001 --routes routes.json",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview"
@@ -44,6 +44,6 @@
     "vite": "^4.4.5"
   },
   "engines": {
-    "node": "18.16.1"
+    "node": "18.18.2"
   }
 }
